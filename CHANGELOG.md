@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2.0.1
-- [BUGFIX] The return to the shop sets only the redirect status of a payment. It no longer takes other values from the URL
+- [BUGFIX] `CaptureAction` takes only `redirect_status` from the return URL
 
 ## 2.0.0
 - [NEW FEATURE | **BC BREAK**] `TransactionCreate` Object added: The object `DachcomDigital\Payum\PostFinance\Flex\Transaction\Transaction` 
