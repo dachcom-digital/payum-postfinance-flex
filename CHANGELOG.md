@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.0.1
+- [BUGFIX] The return to the shop sets only the redirect status of a payment. It no longer takes other values from the URL
+
 ## 2.0.0
 - [NEW FEATURE | **BC BREAK**] `TransactionCreate` Object added: The object `DachcomDigital\Payum\PostFinance\Flex\Transaction\Transaction` 
 now provides a `getTransactionCreateObject` method, which gives you full control over the transaction data. 
