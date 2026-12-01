@@ -48,7 +48,7 @@ class CaptureAction implements ActionInterface, ApiAwareInterface, GatewayAwareI
         $this->gateway->execute($httpRequest = new GetHttpRequest());
 
         if (array_key_exists('redirect_status', $httpRequest->query)) {
-            $model->replace($httpRequest->query);
+            $model['redirect_status'] = $httpRequest->query['redirect_status'];
 
             return;
         }
